@@ -1,48 +1,62 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 280" width="900" height="280" role="img" aria-labelledby="heroTitle heroDesc">
   <title id="heroTitle">Gabriel Kataoka — Software Engineering &amp; Fullstack Web Development</title>
-  <desc id="heroDesc">Obsidian dark-themed GitHub profile hero banner for Gabriel Kataoka (@devkataoka) featuring an animated terminal subtitle and system architecture orbit.</desc>
+  <desc id="heroDesc">Warm charcoal and vermilion Japanese minimalist GitHub profile banner for Gabriel Kataoka (@devkataoka) featuring an animated terminal subtitle and Kataoka mountain-and-sun emblem.</desc>
   <defs>
     <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#07090E"/>
-      <stop offset="55%" stop-color="#090D14"/>
-      <stop offset="100%" stop-color="#0D1117"/>
+      <stop offset="0%" stop-color="#191714"/>
+      <stop offset="55%" stop-color="#1E1B17"/>
+      <stop offset="100%" stop-color="#211E1A"/>
     </linearGradient>
 
-    <radialGradient id="glowCyan" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22"/>
-      <stop offset="60%" stop-color="#38BDF8" stop-opacity="0.06"/>
-      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    <radialGradient id="glowSun" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#BC4E40" stop-opacity="0.24"/>
+      <stop offset="55%" stop-color="#BC4E40" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#BC4E40" stop-opacity="0"/>
     </radialGradient>
 
-    <radialGradient id="glowIndigo" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.20"/>
-      <stop offset="60%" stop-color="#818CF8" stop-opacity="0.05"/>
-      <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
+    <radialGradient id="glowMist" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#EAE5DB" stop-opacity="0.10"/>
+      <stop offset="60%" stop-color="#C8A87E" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#EAE5DB" stop-opacity="0"/>
     </radialGradient>
 
     <linearGradient id="beamGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
-      <stop offset="40%" stop-color="#38BDF8" stop-opacity="0.85"/>
-      <stop offset="65%" stop-color="#818CF8" stop-opacity="0.85"/>
-      <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#BC4E40" stop-opacity="0"/>
+      <stop offset="40%" stop-color="#BC4E40" stop-opacity="0.9"/>
+      <stop offset="65%" stop-color="#EAE5DB" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#EAE5DB" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="horizonGlint" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#BC4E40" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#BC4E40" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#BC4E40" stop-opacity="0"/>
     </linearGradient>
 
     <linearGradient id="titleShimmer" x1="-100%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#F8FAFC"/>
-      <stop offset="35%" stop-color="#CBD5E1"/>
-      <stop offset="50%" stop-color="#38BDF8"/>
-      <stop offset="65%" stop-color="#E2E8F0"/>
-      <stop offset="100%" stop-color="#F8FAFC"/>
-      <animate attributeName="x1" values="-100%;100%" dur="6s" repeatCount="indefinite"/>
-      <animate attributeName="x2" values="100%;300%" dur="6s" repeatCount="indefinite"/>
+      <stop offset="0%" stop-color="#EAE5DB"/>
+      <stop offset="36%" stop-color="#F4F0E4"/>
+      <stop offset="50%" stop-color="#D96858"/>
+      <stop offset="64%" stop-color="#F4F0E4"/>
+      <stop offset="100%" stop-color="#EAE5DB"/>
+      <animate attributeName="x1" values="-100%;100%" dur="6.5s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="100%;300%" dur="6.5s" repeatCount="indefinite"/>
     </linearGradient>
 
     <pattern id="dotGrid" x="0" y="0" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="12" cy="12" r="1" fill="#30363D" opacity="0.45"/>
+      <circle cx="12" cy="12" r="1" fill="#3A362F" opacity="0.55"/>
     </pattern>
 
     <clipPath id="heroClip">
       <rect x="1" y="1" width="898" height="278" rx="16"/>
+    </clipPath>
+
+    <clipPath id="horizonClip">
+      <rect x="590" y="20" width="260" height="142"/>
+    </clipPath>
+
+    <clipPath id="lineClip">
+      <rect x="600" y="159" width="240" height="6"/>
     </clipPath>
 
     <style>
@@ -50,7 +64,7 @@
       .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace; }
 
       .sweep-beam {
-        animation: beamSlide 5s linear infinite;
+        animation: beamSlide 5.5s linear infinite;
       }
       @keyframes beamSlide {
         0% { transform: translateX(-240px); }
@@ -61,11 +75,11 @@
       .glow-b { animation: floatB 13s ease-in-out infinite; }
       @keyframes floatA {
         0%, 100% { transform: translate(0px, 0px); }
-        50% { transform: translate(28px, 14px); }
+        50% { transform: translate(22px, 12px); }
       }
       @keyframes floatB {
         0%, 100% { transform: translate(0px, 0px); }
-        50% { transform: translate(-24px, -16px); }
+        50% { transform: translate(-20px, -12px); }
       }
 
       .ping-ring {
@@ -106,45 +120,35 @@
         50%, 100% { opacity: 0; }
       }
 
-      .orbit-cw {
-        transform-origin: 720px 140px;
-        animation: spinCw 36s linear infinite;
+      .sun-rise {
+        animation: sunFloat 6s ease-in-out infinite;
       }
-      .orbit-ccw {
-        transform-origin: 720px 140px;
-        animation: spinCcw 24s linear infinite;
-      }
-      @keyframes spinCw {
-        from { transform: rotate(0deg); }
-        to { transform: rotate(360deg); }
-      }
-      @keyframes spinCcw {
-        from { transform: rotate(360deg); }
-        to { transform: rotate(0deg); }
+      @keyframes sunFloat {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-5px); }
       }
 
-      .pulse-line-1 { stroke-dasharray: 12 72; animation: dataFlow 2.6s linear infinite; }
-      .pulse-line-2 { stroke-dasharray: 12 72; animation: dataFlow 2.6s linear infinite -0.65s; }
-      .pulse-line-3 { stroke-dasharray: 12 72; animation: dataFlow 2.6s linear infinite -1.3s; }
-      .pulse-line-4 { stroke-dasharray: 12 72; animation: dataFlow 2.6s linear infinite -1.95s; }
-      @keyframes dataFlow {
-        from { stroke-dashoffset: 84; }
-        to { stroke-dashoffset: 0; }
+      .sun-aura {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: auraBreath 6s ease-in-out infinite;
+      }
+      @keyframes auraBreath {
+        0%, 100% { transform: scale(1); opacity: 0.35; }
+        50% { transform: scale(1.12); opacity: 0.65; }
       }
 
-      .core-halo {
-        transform-origin: 720px 140px;
-        animation: haloPulse 3.6s ease-in-out infinite;
+      .glint-slide {
+        animation: glintMove 4.5s ease-in-out infinite;
       }
-      @keyframes haloPulse {
-        0%, 100% { transform: scale(1); opacity: 0.45; }
-        50% { transform: scale(1.16); opacity: 0.85; }
+      @keyframes glintMove {
+        0% { transform: translateX(520px); }
+        100% { transform: translateX(880px); }
       }
 
       @media (prefers-reduced-motion: reduce) {
         .sweep-beam, .glow-a, .glow-b, .ping-ring, .cursor,
-        .orbit-cw, .orbit-ccw, .pulse-line-1, .pulse-line-2,
-        .pulse-line-3, .pulse-line-4, .core-halo,
+        .sun-rise, .sun-aura, .glint-slide,
         .term-2, .term-3 { animation: none; }
         .term-1 { animation: none; opacity: 1; transform: none; }
         .term-2, .term-3 { opacity: 0; }
@@ -157,87 +161,96 @@
 
   <g clip-path="url(#heroClip)">
     <rect x="1" y="1" width="898" height="278" fill="url(#dotGrid)"/>
-    <circle class="glow-a" cx="180" cy="60" r="210" fill="url(#glowCyan)"/>
-    <circle class="glow-b" cx="720" cy="210" r="220" fill="url(#glowIndigo)"/>
+    <circle class="glow-a" cx="170" cy="60" r="200" fill="url(#glowMist)"/>
+    <circle class="glow-b" cx="732" cy="105" r="190" fill="url(#glowSun)"/>
     <rect class="sweep-beam" x="0" y="1" width="220" height="2" fill="url(#beamGrad)"/>
   </g>
 
   <!-- Card Border -->
-  <rect x="1" y="1" width="898" height="278" rx="16" fill="none" stroke="#1F2937" stroke-width="1.2"/>
+  <rect x="1" y="1" width="898" height="278" rx="16" fill="none" stroke="#3A362F" stroke-width="1.2"/>
 
   <!-- Left Column -->
   <!-- Status Pill -->
-  <rect x="48" y="36" width="336" height="28" rx="14" fill="#0B1017" stroke="#1F2937" stroke-width="1"/>
-  <circle class="ping-ring" cx="66" cy="50" r="4" fill="#3FB950"/>
-  <circle cx="66" cy="50" r="4" fill="#3FB950"/>
-  <text x="80" y="54" class="mono" font-size="10.5" font-weight="600" letter-spacing="1.1" fill="#9CA3AF">FLORIANÓPOLIS, BR  •  SOFTWARE ENGINEERING</text>
+  <rect x="48" y="36" width="336" height="28" rx="14" fill="#181613" stroke="#3A362F" stroke-width="1"/>
+  <circle class="ping-ring" cx="66" cy="50" r="4" fill="#BC4E40"/>
+  <circle cx="66" cy="50" r="4" fill="#BC4E40"/>
+  <text x="80" y="54" class="mono" font-size="10.5" font-weight="600" letter-spacing="1.1" fill="#A8A095">FLORIANÓPOLIS, BR  •  SOFTWARE ENGINEERING</text>
 
   <!-- Name -->
   <text x="48" y="120" class="sans" font-size="44" font-weight="800" letter-spacing="-1" fill="url(#titleShimmer)">Gabriel Kataoka</text>
 
   <!-- Handle & Subtitle -->
   <text x="48" y="149" class="sans" font-size="15" font-weight="500">
-    <tspan class="mono" fill="#38BDF8" font-weight="600">@devkataoka</tspan>
-    <tspan fill="#4B5563">  ·  </tspan>
-    <tspan fill="#8B949E">Fullstack Web Development</tspan>
+    <tspan class="mono" fill="#BC4E40" font-weight="700">@devkataoka</tspan>
+    <tspan fill="#5C564D">  ·  </tspan>
+    <tspan fill="#A8A095">Fullstack Web Development</tspan>
   </text>
 
   <!-- Cycling Terminal Subtitle -->
-  <rect x="48" y="172" width="490" height="32" rx="8" fill="#080B10" stroke="#161E29" stroke-width="1"/>
-  <text x="62" y="192" class="mono term-1" font-size="12.5" fill="#CBD5E1">
-    <tspan fill="#38BDF8" font-weight="700">$</tspan> building scalable fullstack web applications <tspan class="cursor" fill="#38BDF8">_</tspan>
+  <rect x="48" y="172" width="490" height="32" rx="8" fill="#181613" stroke="#322E28" stroke-width="1"/>
+  <text x="62" y="192" class="mono term-1" font-size="12.5" fill="#EAE5DB">
+    <tspan fill="#BC4E40" font-weight="700">$</tspan> building scalable fullstack web applications <tspan class="cursor" fill="#BC4E40">_</tspan>
   </text>
-  <text x="62" y="192" class="mono term-2" font-size="12.5" fill="#CBD5E1">
-    <tspan fill="#818CF8" font-weight="700">$</tspan> typescript · react · node.js · laravel · postgresql <tspan class="cursor" fill="#818CF8">_</tspan>
+  <text x="62" y="192" class="mono term-2" font-size="12.5" fill="#EAE5DB">
+    <tspan fill="#C8A87E" font-weight="700">$</tspan> typescript · react · node.js · laravel · postgresql <tspan class="cursor" fill="#C8A87E">_</tspan>
   </text>
-  <text x="62" y="192" class="mono term-3" font-size="12.5" fill="#CBD5E1">
-    <tspan fill="#3FB950" font-weight="700">$</tspan> clean architecture · containerized infrastructure <tspan class="cursor" fill="#3FB950">_</tspan>
+  <text x="62" y="192" class="mono term-3" font-size="12.5" fill="#EAE5DB">
+    <tspan fill="#BC4E40" font-weight="700">$</tspan> clean architecture · containerized infrastructure <tspan class="cursor" fill="#BC4E40">_</tspan>
   </text>
 
   <!-- Focus Chips -->
-  <rect x="48" y="220" width="164" height="26" rx="6" fill="#0B1017" stroke="#1F2937" stroke-width="1"/>
-  <circle cx="62" cy="233" r="2.5" fill="#38BDF8"/>
-  <text x="72" y="237" class="mono" font-size="11" fill="#94A3B8">Software Engineering</text>
+  <rect x="48" y="220" width="164" height="26" rx="6" fill="#181613" stroke="#3A362F" stroke-width="1"/>
+  <circle cx="62" cy="233" r="2.5" fill="#BC4E40"/>
+  <text x="72" y="237" class="mono" font-size="11" fill="#A8A095">Software Engineering</text>
 
-  <rect x="222" y="220" width="124" height="26" rx="6" fill="#0B1017" stroke="#1F2937" stroke-width="1"/>
-  <circle cx="236" cy="233" r="2.5" fill="#818CF8"/>
-  <text x="246" y="237" class="mono" font-size="11" fill="#94A3B8">Fullstack Web</text>
+  <rect x="222" y="220" width="124" height="26" rx="6" fill="#181613" stroke="#3A362F" stroke-width="1"/>
+  <circle cx="236" cy="233" r="2.5" fill="#EAE5DB"/>
+  <text x="246" y="237" class="mono" font-size="11" fill="#A8A095">Fullstack Web</text>
 
-  <rect x="356" y="220" width="136" height="26" rx="6" fill="#0B1017" stroke="#1F2937" stroke-width="1"/>
-  <circle cx="370" cy="233" r="2.5" fill="#3FB950"/>
-  <text x="380" y="237" class="mono" font-size="11" fill="#94A3B8">Backend &amp; Infra</text>
+  <rect x="356" y="220" width="136" height="26" rx="6" fill="#181613" stroke="#3A362F" stroke-width="1"/>
+  <circle cx="370" cy="233" r="2.5" fill="#C8A87E"/>
+  <text x="380" y="237" class="mono" font-size="11" fill="#A8A095">Backend &amp; Infra</text>
 
-  <!-- Right Column: System Architecture Orbit -->
-  <circle cx="720" cy="140" r="102" fill="none" stroke="#161E29" stroke-width="1"/>
-  <circle class="orbit-cw" cx="720" cy="140" r="84" fill="none" stroke="#38BDF8" stroke-opacity="0.32" stroke-width="1.2" stroke-dasharray="6 8"/>
-  <circle class="orbit-ccw" cx="720" cy="140" r="56" fill="none" stroke="#818CF8" stroke-opacity="0.38" stroke-width="1.2" stroke-dasharray="4 6"/>
+  <!-- Right Column: Kataoka Mountain & Rising Sun Emblem -->
+  <circle cx="720" cy="140" r="108" fill="#181613" fill-opacity="0.45" stroke="#3A362F" stroke-width="1"/>
+  <circle cx="720" cy="140" r="100" fill="none" stroke="#3A362F" stroke-opacity="0.45" stroke-width="0.8" stroke-dasharray="3 5"/>
 
-  <!-- Spokes & Data Pulses -->
-  <line x1="720" y1="140" x2="720" y2="56" stroke="#1F2937" stroke-width="1.2"/>
-  <line x1="720" y1="140" x2="804" y2="140" stroke="#1F2937" stroke-width="1.2"/>
-  <line x1="720" y1="140" x2="720" y2="224" stroke="#1F2937" stroke-width="1.2"/>
-  <line x1="720" y1="140" x2="636" y2="140" stroke="#1F2937" stroke-width="1.2"/>
+  <g clip-path="url(#horizonClip)">
+    <!-- Soft Breathing Aura Behind Sun -->
+    <circle class="sun-aura" cx="732" cy="94" r="39" fill="none" stroke="#BC4E40" stroke-opacity="0.32" stroke-width="1"/>
+    <!-- Vermilion Sun -->
+    <circle class="sun-rise" cx="732" cy="94" r="27" fill="#BC4E40"/>
+    <!-- Back Mountain (#3A362F) -->
+    <polygon points="700,162 764,97 822,162" fill="#3A362F"/>
+    <!-- Front Mountain (#211E1A fill, #EAE5DB stroke) -->
+    <polygon points="618,162 688,76 756,162" fill="#211E1A" stroke="#EAE5DB" stroke-width="2.4" stroke-linejoin="round"/>
+  </g>
 
-  <line class="pulse-line-1" x1="720" y1="140" x2="720" y2="56" stroke="#38BDF8" stroke-width="2" stroke-linecap="round"/>
-  <line class="pulse-line-2" x1="720" y1="140" x2="804" y2="140" stroke="#818CF8" stroke-width="2" stroke-linecap="round"/>
-  <line class="pulse-line-3" x1="720" y1="140" x2="720" y2="224" stroke="#3FB950" stroke-width="2" stroke-linecap="round"/>
-  <line class="pulse-line-4" x1="720" y1="140" x2="636" y2="140" stroke="#38BDF8" stroke-width="2" stroke-linecap="round"/>
+  <!-- Horizon Line + Animated Vermilion Glint -->
+  <line x1="604" y1="162" x2="836" y2="162" stroke="#EAE5DB" stroke-width="2.2" stroke-linecap="round"/>
+  <g clip-path="url(#lineClip)">
+    <rect class="glint-slide" x="0" y="160.8" width="56" height="2.4" fill="url(#horizonGlint)"/>
+  </g>
 
-  <!-- Peripheral Nodes -->
-  <circle cx="720" cy="56" r="17" fill="#090D14" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1.2"/>
-  <text x="720" y="60" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#38BDF8">UI</text>
-
-  <circle cx="804" cy="140" r="17" fill="#090D14" stroke="#818CF8" stroke-opacity="0.55" stroke-width="1.2"/>
-  <text x="804" y="144" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#818CF8">API</text>
-
-  <circle cx="720" cy="224" r="17" fill="#090D14" stroke="#3FB950" stroke-opacity="0.55" stroke-width="1.2"/>
-  <text x="720" y="228" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#3FB950">DB</text>
-
-  <circle cx="636" cy="140" r="17" fill="#090D14" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1.2"/>
-  <text x="636" y="144" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#38BDF8">OPS</text>
-
-  <!-- Core Node -->
-  <circle class="core-halo" cx="720" cy="140" r="32" fill="none" stroke="#38BDF8" stroke-opacity="0.28" stroke-width="1"/>
-  <circle cx="720" cy="140" r="25" fill="#080B10" stroke="#38BDF8" stroke-opacity="0.75" stroke-width="1.4"/>
-  <text x="720" y="145" text-anchor="middle" class="mono" font-size="13" font-weight="700" fill="#F8FAFC">&lt;/&gt;</text>
+  <!-- Emblem Typography -->
+  <text x="720" y="190" text-anchor="middle" class="sans" font-size="12" font-weight="600" letter-spacing="5" fill="#EAE5DB">KATAOKA</text>
+  <!-- Pure Vector Kanji Marks: 片 岡 (font-independent) -->
+  <g fill="none" stroke="#BC4E40" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <!-- 片 -->
+    <g transform="translate(703, 203)">
+      <path d="M 1.5 0.5 V 6.5 Q 1.5 9.5 0 11"/>
+      <path d="M 5.2 0.5 V 4.2"/>
+      <path d="M 1.5 4.2 H 9.2"/>
+      <path d="M 1.5 7.2 H 7.4 V 11"/>
+    </g>
+    <!-- 岡 -->
+    <g transform="translate(725, 203)">
+      <path d="M 1 11 V 0.8 H 10 V 10.6 L 8.5 10.2"/>
+      <path d="M 3.2 2.2 L 4.2 3.8"/>
+      <path d="M 7.8 2.2 L 6.8 3.8"/>
+      <path d="M 2.4 4.5 H 8.6"/>
+      <path d="M 5.5 4.5 V 8.8"/>
+      <path d="M 3.3 6.3 V 8.8 H 7.7 V 6.3"/>
+    </g>
+  </g>
 </svg>

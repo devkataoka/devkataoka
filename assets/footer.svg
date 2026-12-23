@@ -1,16 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 96" width="900" height="96" role="img" aria-label="devkataoka · Software Engineering · Florianópolis, SC">
   <defs>
     <linearGradient id="footerBg" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#090C12"/>
-      <stop offset="100%" stop-color="#07090E"/>
+      <stop offset="0%" stop-color="#211E1A"/>
+      <stop offset="100%" stop-color="#181613"/>
     </linearGradient>
-    <linearGradient id="waveCyan" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22"/>
-      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.02"/>
+    <linearGradient id="waveVermilion" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#BC4E40" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#BC4E40" stop-opacity="0.03"/>
     </linearGradient>
-    <linearGradient id="waveIndigo" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.18"/>
-      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.02"/>
+    <linearGradient id="waveUmber" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#3A362F" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#3A362F" stop-opacity="0.12"/>
     </linearGradient>
     <clipPath id="footerClip">
       <rect x="1" y="1" width="898" height="94" rx="14"/>
@@ -32,17 +32,17 @@
   <rect x="1" y="1" width="898" height="94" rx="14" fill="url(#footerBg)"/>
 
   <g clip-path="url(#footerClip)">
-    <path class="wave-slow" d="M 0 64 Q 112.5 50 225 64 T 450 64 T 675 64 T 900 64 T 1125 64 T 1350 64 T 1575 64 T 1800 64 L 1800 96 L 0 96 Z" fill="url(#waveIndigo)"/>
-    <path class="wave-fast" d="M 0 70 Q 112.5 58 225 70 T 450 70 T 675 70 T 900 70 T 1125 70 T 1350 70 T 1575 70 T 1800 70 L 1800 96 L 0 96 Z" fill="url(#waveCyan)"/>
+    <path class="wave-slow" d="M 0 64 Q 112.5 50 225 64 T 450 64 T 675 64 T 900 64 T 1125 64 T 1350 64 T 1575 64 T 1800 64 L 1800 96 L 0 96 Z" fill="url(#waveUmber)"/>
+    <path class="wave-fast" d="M 0 70 Q 112.5 58 225 70 T 450 70 T 675 70 T 900 70 T 1125 70 T 1350 70 T 1575 70 T 1800 70 L 1800 96 L 0 96 Z" fill="url(#waveVermilion)"/>
   </g>
 
-  <rect x="1" y="1" width="898" height="94" rx="14" fill="none" stroke="#1F2937" stroke-width="1.2"/>
+  <rect x="1" y="1" width="898" height="94" rx="14" fill="none" stroke="#3A362F" stroke-width="1.2"/>
 
-  <text x="450" y="42" text-anchor="middle" class="mono" font-size="11.5" letter-spacing="0.8" fill="#94A3B8">
-    <tspan fill="#38BDF8" font-weight="700">devkataoka</tspan>
-    <tspan fill="#475569">  ·  </tspan>
-    <tspan>Software Engineering</tspan>
-    <tspan fill="#475569">  ·  </tspan>
-    <tspan>Florianópolis, SC</tspan>
+  <text x="450" y="42" text-anchor="middle" class="mono" font-size="11.5" letter-spacing="0.8">
+    <tspan fill="#BC4E40" font-weight="700">devkataoka</tspan>
+    <tspan fill="#6B6459">  ·  </tspan>
+    <tspan fill="#EAE5DB">Software Engineering</tspan>
+    <tspan fill="#6B6459">  ·  </tspan>
+    <tspan fill="#A8A095">Florianópolis, SC</tspan>
   </text>
 </svg>
