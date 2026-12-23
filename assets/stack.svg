@@ -1,0 +1,200 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 310" width="900" height="310" role="img" aria-labelledby="stackTitle stackDesc">
+  <title id="stackTitle">Tech Stack — Frontend, Backend &amp; Data Infrastructure</title>
+  <desc id="stackDesc">Three-column dark bento grid showing Gabriel Kataoka's technical stack: TypeScript, JavaScript, React, Node.js, Hono, Express, PHP, Laravel, PostgreSQL, pgvector, Docker, Linux, and Git.</desc>
+  <defs>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0B0F17"/>
+      <stop offset="100%" stop-color="#07090E"/>
+    </linearGradient>
+    <linearGradient id="sheen1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sheen2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sheen3" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3FB950" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#3FB950" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#3FB950" stop-opacity="0"/>
+    </linearGradient>
+
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace; }
+
+      .conn-flow {
+        stroke-dasharray: 4 4;
+        animation: flowRight 1.6s linear infinite;
+      }
+      @keyframes flowRight {
+        from { stroke-dashoffset: 16; }
+        to { stroke-dashoffset: 0; }
+      }
+
+      .dot-pulse {
+        animation: dotPulse 2.8s ease-in-out infinite;
+      }
+      @keyframes dotPulse {
+        0%, 100% { opacity: 0.55; }
+        50% { opacity: 1; }
+      }
+
+      .eq1 { transform-origin: center bottom; transform-box: fill-box; animation: eqAnim 1.4s ease-in-out infinite; }
+      .eq2 { transform-origin: center bottom; transform-box: fill-box; animation: eqAnim 1.4s ease-in-out infinite 0.2s; }
+      .eq3 { transform-origin: center bottom; transform-box: fill-box; animation: eqAnim 1.4s ease-in-out infinite 0.4s; }
+      .eq4 { transform-origin: center bottom; transform-box: fill-box; animation: eqAnim 1.4s ease-in-out infinite 0.6s; }
+      .eq5 { transform-origin: center bottom; transform-box: fill-box; animation: eqAnim 1.4s ease-in-out infinite 0.8s; }
+      .eq6 { transform-origin: center bottom; transform-box: fill-box; animation: eqAnim 1.4s ease-in-out infinite 1.0s; }
+      .eq7 { transform-origin: center bottom; transform-box: fill-box; animation: eqAnim 1.4s ease-in-out infinite 1.2s; }
+
+      @keyframes eqAnim {
+        0%, 100% { transform: scaleY(0.45); opacity: 0.55; }
+        50% { transform: scaleY(1); opacity: 1; }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .conn-flow, .dot-pulse, .eq1, .eq2, .eq3, .eq4, .eq5, .eq6, .eq7 { animation: none; }
+      }
+    </style>
+  </defs>
+
+  <!-- Animated Flow Connectors Between Bento Cards -->
+  <line x1="283" y1="155" x2="309" y2="155" stroke="#1F2937" stroke-width="1.5"/>
+  <line class="conn-flow" x1="283" y1="155" x2="309" y2="155" stroke="#38BDF8" stroke-opacity="0.7" stroke-width="1.5"/>
+  <circle cx="283" cy="155" r="2.5" fill="#38BDF8"/>
+  <circle cx="309" cy="155" r="2.5" fill="#818CF8"/>
+
+  <line x1="591" y1="155" x2="617" y2="155" stroke="#1F2937" stroke-width="1.5"/>
+  <line class="conn-flow" x1="591" y1="155" x2="617" y2="155" stroke="#818CF8" stroke-opacity="0.7" stroke-width="1.5"/>
+  <circle cx="591" cy="155" r="2.5" fill="#818CF8"/>
+  <circle cx="617" cy="155" r="2.5" fill="#3FB950"/>
+
+  <!-- CARD 1: FRONTEND & CORE (x=1) -->
+  <g>
+    <rect x="1" y="10" width="282" height="290" rx="14" fill="url(#cardGrad)" stroke="#1F2937" stroke-width="1.2"/>
+    <rect x="21" y="10" width="242" height="1.8" fill="url(#sheen1)"/>
+
+    <circle class="dot-pulse" cx="25" cy="34" r="3.5" fill="#38BDF8"/>
+    <text x="36" y="38" class="mono" font-size="11" font-weight="700" letter-spacing="0.9" fill="#38BDF8">01 / FRONTEND &amp; CORE</text>
+    <line x1="19" y1="50" x2="265" y2="50" stroke="#161E29" stroke-width="1"/>
+
+    <!-- Row 1: TypeScript -->
+    <rect x="19" y="60" width="246" height="36" rx="8" fill="#0C111A" stroke="#18212F" stroke-width="1"/>
+    <rect x="29" y="72" width="12" height="12" rx="3" fill="#3178C6"/>
+    <text x="50" y="82.5" class="sans" font-size="13" font-weight="600" fill="#F1F5F9">TypeScript</text>
+    <text x="255" y="82" text-anchor="end" class="mono" font-size="10.5" fill="#64748B">Typed JS</text>
+
+    <!-- Row 2: JavaScript -->
+    <rect x="19" y="104" width="246" height="36" rx="8" fill="#0C111A" stroke="#18212F" stroke-width="1"/>
+    <rect x="29" y="116" width="12" height="12" rx="3" fill="#F7DF1E"/>
+    <text x="50" y="126.5" class="sans" font-size="13" font-weight="600" fill="#F1F5F9">JavaScript</text>
+    <text x="255" y="126" text-anchor="end" class="mono" font-size="10.5" fill="#64748B">ESNext</text>
+
+    <!-- Row 3: React -->
+    <rect x="19" y="148" width="246" height="36" rx="8" fill="#0C111A" stroke="#18212F" stroke-width="1"/>
+    <rect x="29" y="160" width="12" height="12" rx="3" fill="#61DAFB"/>
+    <text x="50" y="170.5" class="sans" font-size="13" font-weight="600" fill="#F1F5F9">React</text>
+    <text x="255" y="170" text-anchor="end" class="mono" font-size="10.5" fill="#64748B">UI / SPA</text>
+
+    <!-- Mini Telemetry Panel -->
+    <rect x="19" y="194" width="246" height="78" rx="10" fill="#080B10" stroke="#18212F" stroke-width="1"/>
+    <text x="31" y="213" class="mono" font-size="10" font-weight="700" letter-spacing="0.8" fill="#64748B">ARCHITECTURE FOCUS</text>
+
+    <g>
+      <rect class="eq1" x="190" y="204" width="4" height="20" rx="2" fill="#38BDF8"/>
+      <rect class="eq2" x="198" y="208" width="4" height="16" rx="2" fill="#818CF8"/>
+      <rect class="eq3" x="206" y="201" width="4" height="23" rx="2" fill="#38BDF8"/>
+      <rect class="eq4" x="214" y="206" width="4" height="18" rx="2" fill="#3FB950"/>
+      <rect class="eq5" x="222" y="202" width="4" height="22" rx="2" fill="#38BDF8"/>
+      <rect class="eq6" x="230" y="209" width="4" height="15" rx="2" fill="#818CF8"/>
+      <rect class="eq7" x="238" y="204" width="4" height="20" rx="2" fill="#38BDF8"/>
+    </g>
+
+    <line x1="31" y1="234" x2="253" y2="234" stroke="#141B24" stroke-width="1"/>
+    <text x="31" y="256" class="sans" font-size="12" font-weight="500" fill="#94A3B8">Type-Safe &amp; Component-Driven UI</text>
+  </g>
+
+  <!-- CARD 2: BACKEND & APIS (x=309) -->
+  <g>
+    <rect x="309" y="10" width="282" height="290" rx="14" fill="url(#cardGrad)" stroke="#1F2937" stroke-width="1.2"/>
+    <rect x="329" y="10" width="242" height="1.8" fill="url(#sheen2)"/>
+
+    <circle class="dot-pulse" cx="333" cy="34" r="3.5" fill="#818CF8"/>
+    <text x="344" y="38" class="mono" font-size="11" font-weight="700" letter-spacing="0.9" fill="#818CF8">02 / BACKEND &amp; APIS</text>
+    <line x1="327" y1="50" x2="573" y2="50" stroke="#161E29" stroke-width="1"/>
+
+    <!-- Row 1: Node.js -->
+    <rect x="327" y="60" width="246" height="36" rx="8" fill="#0C111A" stroke="#18212F" stroke-width="1"/>
+    <rect x="337" y="72" width="12" height="12" rx="3" fill="#5FA04E"/>
+    <text x="358" y="82.5" class="sans" font-size="13" font-weight="600" fill="#F1F5F9">Node.js</text>
+    <text x="563" y="82" text-anchor="end" class="mono" font-size="10.5" fill="#64748B">Runtime</text>
+
+    <!-- Row 2: Hono -->
+    <rect x="327" y="104" width="246" height="36" rx="8" fill="#0C111A" stroke="#18212F" stroke-width="1"/>
+    <rect x="337" y="116" width="12" height="12" rx="3" fill="#E36002"/>
+    <text x="358" y="126.5" class="sans" font-size="13" font-weight="600" fill="#F1F5F9">Hono</text>
+    <text x="563" y="126" text-anchor="end" class="mono" font-size="10.5" fill="#64748B">Edge / HTTP</text>
+
+    <!-- Row 3: Express -->
+    <rect x="327" y="148" width="246" height="36" rx="8" fill="#0C111A" stroke="#18212F" stroke-width="1"/>
+    <rect x="337" y="160" width="12" height="12" rx="3" fill="#E2E8F0"/>
+    <text x="358" y="170.5" class="sans" font-size="13" font-weight="600" fill="#F1F5F9">Express</text>
+    <text x="563" y="170" text-anchor="end" class="mono" font-size="10.5" fill="#64748B">REST APIs</text>
+
+    <!-- Row 4: PHP -->
+    <rect x="327" y="192" width="246" height="36" rx="8" fill="#0C111A" stroke="#18212F" stroke-width="1"/>
+    <rect x="337" y="204" width="12" height="12" rx="3" fill="#777BB4"/>
+    <text x="358" y="214.5" class="sans" font-size="13" font-weight="600" fill="#F1F5F9">PHP</text>
+    <text x="563" y="214" text-anchor="end" class="mono" font-size="10.5" fill="#64748B">Server</text>
+
+    <!-- Row 5: Laravel -->
+    <rect x="327" y="236" width="246" height="36" rx="8" fill="#0C111A" stroke="#18212F" stroke-width="1"/>
+    <rect x="337" y="248" width="12" height="12" rx="3" fill="#FF2D20"/>
+    <text x="358" y="258.5" class="sans" font-size="13" font-weight="600" fill="#F1F5F9">Laravel</text>
+    <text x="563" y="258" text-anchor="end" class="mono" font-size="10.5" fill="#64748B">Fullstack</text>
+  </g>
+
+  <!-- CARD 3: DATA & INFRA (x=617) -->
+  <g>
+    <rect x="617" y="10" width="282" height="290" rx="14" fill="url(#cardGrad)" stroke="#1F2937" stroke-width="1.2"/>
+    <rect x="637" y="10" width="242" height="1.8" fill="url(#sheen3)"/>
+
+    <circle class="dot-pulse" cx="641" cy="34" r="3.5" fill="#3FB950"/>
+    <text x="652" y="38" class="mono" font-size="11" font-weight="700" letter-spacing="0.9" fill="#3FB950">03 / DATA &amp; INFRA</text>
+    <line x1="635" y1="50" x2="881" y2="50" stroke="#161E29" stroke-width="1"/>
+
+    <!-- Row 1: PostgreSQL -->
+    <rect x="635" y="60" width="246" height="36" rx="8" fill="#0C111A" stroke="#18212F" stroke-width="1"/>
+    <rect x="645" y="72" width="12" height="12" rx="3" fill="#4169E1"/>
+    <text x="666" y="82.5" class="sans" font-size="13" font-weight="600" fill="#F1F5F9">PostgreSQL</text>
+    <text x="871" y="82" text-anchor="end" class="mono" font-size="10.5" fill="#64748B">Relational</text>
+
+    <!-- Row 2: pgvector -->
+    <rect x="635" y="104" width="246" height="36" rx="8" fill="#0C111A" stroke="#18212F" stroke-width="1"/>
+    <rect x="645" y="116" width="12" height="12" rx="3" fill="#38BDF8"/>
+    <text x="666" y="126.5" class="sans" font-size="13" font-weight="600" fill="#F1F5F9">pgvector</text>
+    <text x="871" y="126" text-anchor="end" class="mono" font-size="10.5" fill="#64748B">Vectors</text>
+
+    <!-- Row 3: Docker -->
+    <rect x="635" y="148" width="246" height="36" rx="8" fill="#0C111A" stroke="#18212F" stroke-width="1"/>
+    <rect x="645" y="160" width="12" height="12" rx="3" fill="#2496ED"/>
+    <text x="666" y="170.5" class="sans" font-size="13" font-weight="600" fill="#F1F5F9">Docker</text>
+    <text x="871" y="170" text-anchor="end" class="mono" font-size="10.5" fill="#64748B">Containers</text>
+
+    <!-- Row 4: Linux -->
+    <rect x="635" y="192" width="246" height="36" rx="8" fill="#0C111A" stroke="#18212F" stroke-width="1"/>
+    <rect x="645" y="204" width="12" height="12" rx="3" fill="#FCC624"/>
+    <text x="666" y="214.5" class="sans" font-size="13" font-weight="600" fill="#F1F5F9">Linux</text>
+    <text x="871" y="214" text-anchor="end" class="mono" font-size="10.5" fill="#64748B">OS / Shell</text>
+
+    <!-- Row 5: Git -->
+    <rect x="635" y="236" width="246" height="36" rx="8" fill="#0C111A" stroke="#18212F" stroke-width="1"/>
+    <rect x="645" y="248" width="12" height="12" rx="3" fill="#F05032"/>
+    <text x="666" y="258.5" class="sans" font-size="13" font-weight="600" fill="#F1F5F9">Git</text>
+    <text x="871" y="258" text-anchor="end" class="mono" font-size="10.5" fill="#64748B">VCS</text>
+  </g>
+</svg>

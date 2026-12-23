@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 236" width="900" height="236" role="img" aria-labelledby="aboutTitle aboutDesc">
+  <title id="aboutTitle">About Gabriel Kataoka — ~/about.ts</title>
+  <desc id="aboutDesc">Dark terminal window displaying Gabriel Kataoka's TypeScript profile object with education, location, focus areas, and engineering principles.</desc>
+  <defs>
+    <linearGradient id="termBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#090C12"/>
+      <stop offset="100%" stop-color="#07090E"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace; }
+      .ln { fill: #475569; font-size: 12px; }
+      .code { font-size: 12.5px; }
+      .kw { fill: #818CF8; }
+      .id { fill: #38BDF8; }
+      .prop { fill: #CBD5E1; }
+      .str { fill: #3FB950; }
+      .cmt { fill: #64748B; font-style: italic; }
+      .punct { fill: #64748B; }
+
+      .r1 { animation: reveal 8s ease-in-out infinite; }
+      .r2 { animation: reveal 8s ease-in-out infinite 0.12s; }
+      .r3 { animation: reveal 8s ease-in-out infinite 0.24s; }
+      .r4 { animation: reveal 8s ease-in-out infinite 0.36s; }
+      .r5 { animation: reveal 8s ease-in-out infinite 0.48s; }
+      .r6 { animation: reveal 8s ease-in-out infinite 0.60s; }
+      .r7 { animation: reveal 8s ease-in-out infinite 0.72s; }
+      .r8 { animation: reveal 8s ease-in-out infinite 0.84s; }
+
+      @keyframes reveal {
+        0%, 100% { opacity: 0.92; }
+        50% { opacity: 1; }
+      }
+
+      .cursor {
+        animation: cursorBlink 1s steps(2, start) infinite;
+      }
+      @keyframes cursorBlink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .r1, .r2, .r3, .r4, .r5, .r6, .r7, .r8, .cursor { animation: none; opacity: 1; }
+      }
+    </style>
+  </defs>
+
+  <!-- Terminal Frame -->
+  <rect x="1" y="1" width="898" height="234" rx="14" fill="url(#termBg)" stroke="#1F2937" stroke-width="1.2"/>
+
+  <!-- Title Bar -->
+  <path d="M 1 15 Q 1 1 15 1 L 885 1 Q 899 1 899 15 L 899 36 L 1 36 Z" fill="#0B1018"/>
+  <line x1="1" y1="36" x2="899" y2="36" stroke="#1F2937" stroke-width="1"/>
+
+  <!-- Window Controls -->
+  <circle cx="24" cy="19" r="5" fill="#EF4444" opacity="0.75"/>
+  <circle cx="42" cy="19" r="5" fill="#F59E0B" opacity="0.75"/>
+  <circle cx="60" cy="19" r="5" fill="#10B981" opacity="0.75"/>
+
+  <!-- Title & TS Badge -->
+  <text x="450" y="23" text-anchor="middle" class="mono" font-size="11.5" fill="#8B949E">devkataoka@profile — ~/about.ts</text>
+  <rect x="844" y="10" width="34" height="18" rx="5" fill="#0F172A" stroke="#3178C6" stroke-opacity="0.7" stroke-width="1"/>
+  <text x="861" y="22.5" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#38BDF8">TS</text>
+
+  <!-- Line Numbers & Code -->
+  <g class="mono">
+    <g class="r1">
+      <text x="24" y="62" class="ln">01</text>
+      <text x="58" y="62" class="code cmt">// Software Engineering · Fullstack Web Development</text>
+    </g>
+    <g class="r2">
+      <text x="24" y="81" class="ln">02</text>
+      <text x="58" y="81" class="code"><tspan class="kw">export const </tspan><tspan class="id">devkataoka</tspan><tspan class="punct"> = {</tspan></text>
+    </g>
+    <g class="r3">
+      <text x="24" y="100" class="ln">03</text>
+      <text x="58" y="100" class="code">  <tspan class="prop">name</tspan><tspan class="punct">: </tspan><tspan class="str">"Gabriel Kataoka"</tspan><tspan class="punct">,</tspan></text>
+    </g>
+    <g class="r4">
+      <text x="24" y="119" class="ln">04</text>
+      <text x="58" y="119" class="code">  <tspan class="prop">education</tspan><tspan class="punct">: </tspan><tspan class="str">"Software Engineering"</tspan><tspan class="punct">,</tspan></text>
+    </g>
+    <g class="r5">
+      <text x="24" y="138" class="ln">05</text>
+      <text x="58" y="138" class="code">  <tspan class="prop">location</tspan><tspan class="punct">: </tspan><tspan class="str">"Florianópolis, SC — Brazil"</tspan><tspan class="punct">,</tspan></text>
+    </g>
+    <g class="r6">
+      <text x="24" y="157" class="ln">06</text>
+      <text x="58" y="157" class="code">  <tspan class="prop">focus</tspan><tspan class="punct">: [</tspan><tspan class="str">"Fullstack Web"</tspan><tspan class="punct">, </tspan><tspan class="str">"Backend Architecture"</tspan><tspan class="punct">, </tspan><tspan class="str">"Data &amp; Containers"</tspan><tspan class="punct">],</tspan></text>
+    </g>
+    <g class="r7">
+      <text x="24" y="176" class="ln">07</text>
+      <text x="58" y="176" class="code">  <tspan class="prop">principles</tspan><tspan class="punct">: [</tspan><tspan class="str">"Clean Code"</tspan><tspan class="punct">, </tspan><tspan class="str">"Maintainability"</tspan><tspan class="punct">, </tspan><tspan class="str">"Continuous Learning"</tspan><tspan class="punct">],</tspan></text>
+    </g>
+    <g class="r8">
+      <text x="24" y="195" class="ln">08</text>
+      <text x="58" y="195" class="code"><tspan class="punct">} </tspan><tspan class="kw">as const</tspan><tspan class="punct">;</tspan></text>
+    </g>
+  </g>
+
+  <!-- Bottom Prompt -->
+  <line x1="20" y1="207" x2="880" y2="207" stroke="#141B24" stroke-width="1"/>
+  <text x="24" y="224" class="mono" font-size="11.5">
+    <tspan fill="#38BDF8" font-weight="700">$</tspan>
+    <tspan fill="#94A3B8"> status --ready</tspan>
+  </text>
+  <rect class="cursor" x="142" y="213" width="7" height="13" rx="1" fill="#38BDF8"/>
+</svg>
